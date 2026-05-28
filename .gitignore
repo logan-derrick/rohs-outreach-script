@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# Playwright/browser profile data may contain login cookies and local session state.
+.playwright-bom-profile/
+
+# Generated outreach artifacts may contain supplier emails and draft message content.
+rohs_outreach_output/
+
+# Local BOM/PLM input exports may contain internal product and supplier data.
+*.csv
+
+# Local/editor files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

@@ -1,0 +1,11 @@
+{
+  "bom_url": "https://app.bom.com/suppliers/list-main?stay_here_p=1?stay_here_p=1",
+  "output_dir": "rohs_outreach_output",
+  "email_mode": "per-manufacturer",
+  "requester_company": "Cornelis Networks",
+  "cornelis_ai": {
+    "enabled_by_cli_flag": true,
+    "endpoint_env_var": "CORNELIS_AI_ENDPOINT",
+    "api_key_env_var": "CORNELIS_AI_API_KEY"
+  }
+}
